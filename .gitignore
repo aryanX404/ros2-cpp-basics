@@ -1,0 +1,7 @@
+# Build output (created by colcon build)
+build/
+install/
+log/
+
+# Editor settings
+.vscode/
