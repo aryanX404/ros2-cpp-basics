@@ -20,7 +20,7 @@ engine_temperature_publisher → `engine_temp` → cooling_controller → `cooli
 | `timer_node` | Prints a count every second |
 | `hello_node` | Prints one hello message |
 | `new_greet_node` | Prints one greeting message |
-| `launch_countdown_node` | do count donw and then launces |
+| `launch_countdown_node` | Counts down from 10, then prints Liftoff|
 | `first_publisher` | Publishes Hello to `chatter`|
 | `first_subscriber` | Subscribes to `chatter` |
 
