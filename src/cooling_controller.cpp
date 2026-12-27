@@ -13,10 +13,10 @@ class CoolingController : public rclcpp::Node{
 
         if(msg->data > 90){
             fan_cmd.data = true;
-            RCLCPP_WARN(get_logger(),"Temperature is %.1f C above the 90 C limit. Fan : On", msg->data);
+            RCLCPP_WARN(get_logger(),"Temperature is %.1f C, Above the 90 C limit. Fan : On", msg->data);
         }else{
             fan_cmd.data = false;
-            RCLCPP_INFO(get_logger(),"Temperature is %.1f C below the 90 C limit. Fan : Off", msg->data);
+            RCLCPP_INFO(get_logger(),"Temperature is %.1f C, Below the 90 C limit. Fan : Off", msg->data);
 
         }
         pub_->publish(fan_cmd);
